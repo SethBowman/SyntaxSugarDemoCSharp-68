@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\bin\Debug\net9.0\SyntaxSugarDemoCSharp-68.exe
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\bin\Debug\net9.0\SyntaxSugarDemoCSharp-68.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\bin\Debug\net9.0\SyntaxSugarDemoCSharp-68.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\bin\Debug\net9.0\SyntaxSugarDemoCSharp-68.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\bin\Debug\net9.0\SyntaxSugarDemoCSharp-68.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\refint\SyntaxSugarDemoCSharp-68.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\SyntaxSugarDemoCSharp-68.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-68\SyntaxSugarDemoCSharp-68\obj\Debug\net9.0\ref\SyntaxSugarDemoCSharp-68.dll
